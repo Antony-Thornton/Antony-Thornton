@@ -123,7 +123,7 @@ Future plans include a web-based portal and playback feature. If this is of inte
 </p>
 <p align="center">
   <a href="">
-    <img src="https://github-readme-stats-xi-beryl.vercel.app/api/pin?repo=MS3---Online-Cookbook&username=Antony-Thornton&theme=tokyonight" />
+    <img src="" />
   </a>
   <a href="https://github.com/Antony-Thornton/MS4--Fitness-Subscription-App">
     <img src="https://github-readme-stats-xi-beryl.vercel.app/api/pin?repo=MS4--Fitness-Subscription-App&username=Antony-Thornton&theme=tokyonight" />
